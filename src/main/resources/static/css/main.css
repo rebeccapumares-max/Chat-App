@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* FIX: force hidden to override everything */
+.hidden {
+    display: none !important;
+}
+
+/* Username page */
+#username-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Containers */
+.username-page-container,
+.chat-container {
+    width: 100%;
+    max-width: 700px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Username card */
+.username-page-container {
+    padding: 40px;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.accent,
+.primary {
+    background: #2563eb;
+    color: white;
+}
+
+/* Chat page */
+#chat-page {
+    padding: 30px 15px;
+}
+
+/* Header */
+.chat-header {
+    background: #2563eb;
+    color: white;
+    padding: 16px 20px;
+}
+
+/* Connecting text */
+.connecting {
+    padding: 12px 20px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Message list */
+#messageArea {
+    list-style: none;
+    margin: 0;
+    padding: 20px;
+    min-height: 400px;
+    max-height: 400px;
+    overflow-y: auto;
+    background: #fafafa;
+}
+
+/* Individual messages */
+#messageArea li {
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background: #e9eef5;
+    position: relative;
+}
+
+/* Join/leave messages */
+#messageArea li.event-message {
+    text-align: center;
+    background: transparent;
+    color: #777;
+    font-style: italic;
+}
+
+/* Chat messages */
+#messageArea li.chat-message {
+    padding-left: 60px;
+}
+
+/* Avatar */
+#messageArea li.chat-message i {
+    position: absolute;
+    left: 15px;
+    top: 10px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+/* Username */
+#messageArea li.chat-message span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* Message form */
+#messageForm {
+    padding: 15px 20px 20px;
+    border-top: 1px solid #eee;
+    background: white;
+}
+
+/* Input row */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group .form-control {
+    flex: 1;
+}
